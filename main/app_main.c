@@ -72,7 +72,7 @@ static uint8_t at_exeCmdCipupdate(uint8_t *cmd_name)//add get station ip and ap 
 
 static uint8_t at_setupCmdCipupdate(uint8_t para_num)
 {
-    int32_t ota_mode = 0;
+    int32_t ota_mode = 0; 
     int32_t cnt = 0;
     uint8_t* version = NULL;
 
